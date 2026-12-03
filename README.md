@@ -1,3 +1,5 @@
+<!-- author: Danila "akshin_" Axyonov -->
+
 # Лабораторная работа №4 - Основы JavaScript
 
 ## Тема работы
